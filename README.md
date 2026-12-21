@@ -2,7 +2,7 @@
 
 <!-- 徽章区域 -->
 
-![GitHub](https://img.shields.io/github/license/wjyugutou/study-test-demo)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/wjyugutou/study-test-demo)
 
