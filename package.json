@@ -1,5 +1,6 @@
 {
   "name": "nuxt-app",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "version": "1.0.0",
   "private": true,
